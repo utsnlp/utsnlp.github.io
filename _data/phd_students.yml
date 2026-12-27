@@ -60,6 +60,17 @@
 
 
 
+- name: Yongxin Deng
+  photo: yongxin.jpg
+  duration: 2025
+  cosupervision: Zhen Fang
+  topic: "Trustworthy LLMs: Hallucination Detection and Fairness"
+  url:
+    personal_site:
+    google_scholar: https://scholar.google.com/citations?user=XHVKNccAAAAJ
+    github: https://github.com/TianYaDY
+    linkedin:
+
 - name: Shunfeng Zheng
   photo: shunfeng.jpg
   duration: 2026
